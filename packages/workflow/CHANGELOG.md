@@ -1,5 +1,11 @@
 # @ai-sdk/workflow
 
+## 2.0.139
+
+### Patch Changes
+
+- a6c12c7: Reject non-boolean `providerExecuted` values when `WorkflowAgent` resumes tool approvals so routing and approval policies agree on where a tool runs.
+
 ## 2.0.138
 
 ### Patch Changes
